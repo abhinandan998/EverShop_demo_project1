@@ -1,0 +1,14 @@
+
+
+<suite name="All Test Suite" parallel="classes" thread-count="5">
+    <listeners>
+        <listener class-name="TestComponent.Listeners"/>
+    </listeners>
+
+    <test name="E2E_and_ErrorTests">
+        <classes>
+            <class name="PageObjectModel.E2E_Test"/>
+            <class name="PageObjectModel.ErrorValidationTest"/>
+        </classes>
+    </test>
+</suite>
