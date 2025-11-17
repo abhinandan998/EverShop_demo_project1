@@ -5,7 +5,7 @@
         <listener class-name="TestComponent.Listeners"/>
     </listeners>
 
-    <test name="E2E_and_ErrorTests">
+    <test name="E2E_and_ErrorTest">
         <classes>
             <class name="PageObjectModel.E2E_Test"/>
             <class name="PageObjectModel.ErrorValidationTest"/>

@@ -45,13 +45,12 @@ public class CheckOutPage extends AbstractComponent {
         Click(continueToPayment);
 
     }
-    public String captureAlertMessage()
+    public void captureAlertMessage()
     {
         By alertLocator = By.xpath("//div[@role='alert']");
         waitForElementLocated(alertLocator);
         String message = driver.findElement(alertLocator).getText().trim();
         System.out.println("Alert message: "+message);
-        return message;
 
 
     }
